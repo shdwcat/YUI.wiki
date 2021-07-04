@@ -1,7 +1,7 @@
 [[Home]]
-<hr>
+<hr/>
 [[Features]]
-<hr>
-* [[YUI Elements]]
+<hr/>
+[[YUI Elements]]
 * [[Shared Properties]]
 * [[panel]]
