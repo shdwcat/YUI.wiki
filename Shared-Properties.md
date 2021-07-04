@@ -10,7 +10,7 @@ All elements have some shared properties:
 |`visible`|boolean|`false`|yes||Controls whether an element is visible. An element that is not visible will not be rendered (and will not take up any layout space). Generally, you will use [[data binding]] to control element visibility based on game data in some way.|
 |`size`  |`auto`, `content`, or [[{size definition}]]|`auto`|no||`size` determines how the element takes up space in a [[panel]] [[layout]]. (NOTE: not consistently supported across elements yet)|
 |`data_source`||`undefined`|yes||The `data_source` property allows you to change the data context for an element and its children. See [[Data Binding]] for more details.|
-|`tooltip`|string or element|`undefined`|yes||Every element can display a tooltip when the cursor is placed over the element. The value can be a string, which will be converted to a [[text]] element, or another element (which could be a [[panel]] with more content!)
+|`tooltip`|string or YUI element|`undefined`|yes||Every element can display a tooltip when the cursor is placed over the element. The value can be a string, which will be converted to a [[text]] element, or another element (which could be a [[panel]] with more content!)
 |`tooltip_width`|number|`500`|no||The maximum width of the tooltip. If text is wider than this value, it will be wrapped|
 |`tooltip_placement`|[[tooltip_placement]]|`bottom_left`|yes||Controls where the tooltip is placed relative to the current element.|
 |`events` |[[{events definition}]]|element-specific (usually no events)|See [[Events]]||The `events` property is where you define handlers for the events supported by each element. Check the Events section in the element's wiki page.|
