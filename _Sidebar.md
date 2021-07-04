@@ -2,7 +2,7 @@
 [[Home]]
 <hr/>
 [[Features]]
-<br/>
+<hr/>
 [[YUI Elements]]
 <ul>
 <li>[[Shared Properties]]</li>
