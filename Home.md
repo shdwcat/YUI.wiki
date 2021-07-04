@@ -20,9 +20,9 @@ Documentation is in progress! Feel free to browse the code while you wait :)
 Contained in this repo is the YUI Example project. If you clone the repo locally you can run the project to get an idea of what YUI is capable of. The Example Project is still a work in progress, but make sure to check out the Inventory Screen for an example of how to quickly set up drag and drop!
 
 ### Dependencies
-YUI has a number of dependencies, which are already included in the project for you.
+YUI has a number of dependencies, which are already included in the project for you. If you are already using a different version of one of these packages, you may run into complications.
 
 Credit to the amazing [@jujuadams](https://github.com/JujuAdams):
-- [Scribble](https://github.com/JujuAdams/Scribble) - Text renderer
+- [Scribble](https://github.com/JujuAdams/Scribble) 7.1.1 - Text renderer
 - [SNAP](https://github.com/JujuAdams/SNAP) - YAML reader
 - [Gumshoe](https://github.com/JujuAdams/Gumshoe) - File finder
