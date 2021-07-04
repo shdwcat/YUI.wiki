@@ -8,4 +8,6 @@
 <li>[[Shared Properties]]</li>
 <li>[[panel]]</li>
 <li>[[text]]</li>
+<li>[[image]]</li>
+<li>[[button]]</li>
 </ul>
