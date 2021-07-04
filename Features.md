@@ -1,5 +1,3 @@
-# Notable Features
-
 ## Live Reload
 Because YUI runs from data files, it can reload any changes you make to those files while the game is running. This allows very fast iteration, and you can even build out whole interfaces from scratch without restarting anything. It does require some quick configuration in order to find the source files on your computer.
 
