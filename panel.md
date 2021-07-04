@@ -1,5 +1,3 @@
-# panel
-
 A `panel` is a container for one or more child elements, and controls how the children are laid out within the panel's available space. Children can be defined in the YUI screen file via the `elements` property, or created at runtime from game data using the `path` and `template` properties.
 
 ## Using `elements`
