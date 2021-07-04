@@ -10,4 +10,5 @@
 <li>[[text]]</li>
 <li>[[image]]</li>
 <li>[[button]]</li>
+<li>[[switch]]</li>
 </ul>
