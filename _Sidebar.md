@@ -1,7 +1,10 @@
+# test
 [[Home]]
 <hr/>
 [[Features]]
-<hr/>
+<br/>
 [[YUI Elements]]
-* [[Shared Properties]]
-* [[panel]]
+<ul>
+<li>[[Shared Properties]]</li>
+<li>[[panel]]</li>
+</ul>
