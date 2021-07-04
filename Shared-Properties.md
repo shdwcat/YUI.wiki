@@ -1,5 +1,3 @@
-# Element Shared Properties
-
 All elements have some shared properties:
 
 |Property|Type|Default Value|Bindable?|Required?|Description|
