@@ -9,7 +9,7 @@ TODO
 ## Core Properties
 
 |Property|Type|Default Value?|Bindable?|Required?|Description|
-|--------|----|-------------|---------|---------|-----------|
+|--------|----|--------------|---------|---------|-----------|
 |`layout`|`vertical`, `horizontal`, `overlay`, `canvas`, or `grid`|`vertical`|no||The `layout` property controls how child elements are positioned within the panel's space. The default is vertical, which will stack elements vertically from top to bottom, and use up only as much space as those elements take up. See [[Layout]] for more details.|
 |elements|An array of YUI elements||no||The `elements` property allows you to define an explicit array of child elements directly in the YUI file.|
 |path|[[{binding}]] to an array||yes||The `path` property (in conjucntion with the `template` property) lets you populate the child elements of an array from game data.|
