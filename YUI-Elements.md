@@ -4,8 +4,8 @@ Elements are the building blocks you use to build up a YUI Screen, such as Panel
 
 * [[panel]]
 * [[text]]
-* [[button]]
 * [[image]]
+* [[button]]
 * [[switch]]
 * [[template]]
 * [[data_template]]
