@@ -3,7 +3,7 @@
 <hr/>
 [[Features]]
 <hr/>
-Concepts:<br>
+<b>Concepts:</b><br>
 <ul>
 <li>[[YUI Files]]</li>
 <li>[[Live Reload]]</li>
