@@ -3,7 +3,7 @@
 
 [[Features]]
 
-<b>Concepts:</b><br>
+<b>Concepts:</b>
 <ul>
 <li>[[YUI Files]]</li>
 <li>[[Live Reload]]</li>
@@ -15,7 +15,7 @@
 </ul>
 
 [[YUI Elements]]<br>
-[[Shared Properties]]<br>
+[[Shared Properties]]
 <ul>
 <li>[[panel]]</li>
 <li>[[text]]</li>
