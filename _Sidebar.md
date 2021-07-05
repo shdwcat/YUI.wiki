@@ -31,6 +31,9 @@
 - [[image]]
 - [[button]]
 - [[switch]]
+- [[data_template]]
+- [[popup]]
+- [[tooltip]]
 
 [[Layouts]]
 - [[vertical]]
