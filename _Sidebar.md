@@ -3,7 +3,8 @@
 
 [[Features]]
 
-<b>Concepts:</b>
+#### Concepts:
+
 <ul>
 <li>[[YUI Files]]
   <ul>
@@ -24,15 +25,16 @@
 <li>[[Templates]]</li>
 </ul>
 
-[[YUI Elements]]<br>
-[[Shared Properties]]
-<ul>
-<li>[[panel]]</li>
-<li>[[text]]</li>
-<li>[[image]]</li>
-<li>[[button]]</li>
-<li>[[switch]]</li>
-</ul>
+[[YUI Elements]] (and [[Shared Properties]])
+- [[panel]]
+- [[text]]
+- [[image]]
+- [[button]]
+- [[switch]]
 
 [[Layouts]]
-<hr/>
+- [[vertical]]
+- [[horizontal]]
+- [[grid]]
+- [[canvas]]
+- [[overlay]]
