@@ -25,7 +25,7 @@
 <li>[[Templates]] (Custom Widgets)</li>
 </ul>
 
-#### [[YUI Elements]]
+#### [[Elements]]
 - [[Shared Properties]]
 - [[panel]]
 - [[text]]
