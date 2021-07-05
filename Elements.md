@@ -11,4 +11,3 @@ Elements:
 * [[switch]]
 * [[data_template]]
 * [[popup]]
-* [[tooltip]]
