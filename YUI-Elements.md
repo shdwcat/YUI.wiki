@@ -2,6 +2,8 @@ Elements are the building blocks you use to build up a YUI Screen, such as Panel
 
 [[Shared Properties]]
 
+Elements:
+
 * [[panel]]
 * [[text]]
 * [[image]]
