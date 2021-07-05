@@ -7,10 +7,10 @@
 Writing UI code is annoying and tedious! Why write UI code when you can edit some powerful little yaml files instead?
 
 Notable [[Features]]:
-- Live Reload while the game is running!
-- Simple but flexible data-binding system to get your game data into the UI
-- Powerful Drag and Drop feature built in (no coding!)
-- Customizable theme
+- [[Live Reload]] while the game is running!
+- Simple but flexible [[Data Binding]] system to get your game data into the UI
+- Powerful [[Drag and Drop]] feature built in (no coding!)
+- Customizable [[Themes]]
 - Template system lets you design and re-use custom widgets
 
 ### OK, where do I start?
