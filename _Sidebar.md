@@ -3,13 +3,16 @@
 <hr/>
 [[Features]]
 <hr/>
-[[YUI Files]]<br>
-[[Live Reload]]<br>
-[[Data Binding]]<br>
-[[Events]]<br>
-[[Interactions]]<br>
-[[Themes]]<br>
-[[Templates]]
+Concepts:<br>
+<ul>
+<li>[[YUI Files]]</li>
+<li>[[Live Reload]]</li>
+<li>[[Data Binding]]</li>
+<li>[[Events]]</li>
+<li>[[Interactions]]</li>
+<li>[[Themes]]</li>
+<li>[[Templates]]</li>
+</ul>
 <hr/>
 [[YUI Elements]]<br>
 [[Shared Properties]]<br>
