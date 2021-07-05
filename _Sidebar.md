@@ -22,7 +22,7 @@
   <ul><li>[[Drag and Drop]]</li></ul>
 </li>
 <li>[[Themes]]</li>
-<li>[[Templates]]</li>
+<li>[[Templates]] (Custom Widgets)</li>
 </ul>
 
 [[YUI Elements]] (and [[Shared Properties]])
