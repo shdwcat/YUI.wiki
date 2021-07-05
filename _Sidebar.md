@@ -4,8 +4,11 @@
 [[Features]]
 <hr/>
 [[YUI Elements]]
+
+[[Shared Properties]]
+
+Elements:
 <ul>
-<li>[[Shared Properties]]</li>
 <li>[[panel]]</li>
 <li>[[text]]</li>
 <li>[[image]]</li>
