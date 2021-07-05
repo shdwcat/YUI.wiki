@@ -1,8 +1,8 @@
 # test
 [[Home]]
-<hr/>
+
 [[Features]]
-<hr/>
+
 <b>Concepts:</b><br>
 <ul>
 <li>[[YUI Files]]</li>
@@ -13,7 +13,7 @@
 <li>[[Themes]]</li>
 <li>[[Templates]]</li>
 </ul>
-<hr/>
+
 [[YUI Elements]]<br>
 [[Shared Properties]]<br>
 <ul>
