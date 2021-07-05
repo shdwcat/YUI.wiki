@@ -3,11 +3,26 @@
 <hr/>
 [[Features]]
 <hr/>
+Concepts:
+
+[[YUI Files]]
+
+[[Live Reload]]
+
+[[Data Binding]]
+
+[[Events]]
+
+[[Interactions]]
+
+[[Themes]]
+
+[[Templates]]
+<hr/>
 [[YUI Elements]]
 
 [[Shared Properties]]
 
-Elements:
 <ul>
 <li>[[panel]]</li>
 <li>[[text]]</li>
@@ -15,3 +30,6 @@ Elements:
 <li>[[button]]</li>
 <li>[[switch]]</li>
 </ul>
+
+[[Layouts]]
+<hr/>
