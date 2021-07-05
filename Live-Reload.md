@@ -1,4 +1,8 @@
-YUI supports Live Reload, which means that you can edit the files for the UI while the game is running, and YUI will reload them the next time you switch back to the game. Once you try it, you'll quickly see how much time this saves you! Though it can be a little difficult at first to remember that you don't have to quit the game before making changes.
+YUI supports Live Reload, which means that you can edit the files for the UI while the game is running, and YUI will reload them the next time you switch back to the game.
+
+Once you try it, you'll quickly see how much time this saves you! Though it can be a little difficult at first to remember that you don't have to quit the game before making changes!
+
+NOTE: YUI won't restart the game, reload the room, reset your game data, or anything like that. Only the UI will be updated!
 
 ## Configuration (Required!)
 
