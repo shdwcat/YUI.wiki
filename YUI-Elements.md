@@ -9,7 +9,6 @@ Elements:
 * [[image]]
 * [[button]]
 * [[switch]]
-* [[template]]
 * [[data_template]]
 * [[popup]]
 * [[tooltip]]
