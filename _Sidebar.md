@@ -2,7 +2,7 @@
 [[Home]]<br/>
 [[Features]]
 
-#### Concepts:
+#### Concepts
 
 <ul>
 <li>[[YUI Files]]
@@ -23,6 +23,11 @@
 <li>[[Themes]]</li>
 <li>[[Templates]] (Custom Widgets)</li>
 </ul>
+
+#### Game Objects
+- [`o_yui_screen`](o_yui_screen)
+- [`YuiGlobals`](YuiGlobals)
+- [`YuiCursorManager`](YuiCursorManager)
 
 #### [[Elements]]
 - [[Shared Properties]]
