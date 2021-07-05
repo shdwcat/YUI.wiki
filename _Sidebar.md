@@ -9,7 +9,7 @@
 <li>[[Live Reload]]</li>
 <li>[[Data Binding]]</li>
 <li>[[Events]]</li>
-<li>[[Interactions]]</li>
+<li>[[Interactions]]<ul><li>[[Drag and Drop]]</li></ul></li>
 <li>[[Themes]]</li>
 <li>[[Templates]]</li>
 </ul>
