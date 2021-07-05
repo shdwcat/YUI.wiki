@@ -1,6 +1,5 @@
 ## Table of Contents
-[[Home]]
-
+[[Home]]<br/>
 [[Features]]
 
 #### Concepts:
