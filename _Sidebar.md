@@ -25,7 +25,8 @@
 <li>[[Templates]] (Custom Widgets)</li>
 </ul>
 
-[[YUI Elements]] (and [[Shared Properties]])
+#### [[YUI Elements]]
+- [[Shared Properties]]
 - [[panel]]
 - [[text]]
 - [[image]]
@@ -35,7 +36,7 @@
 - [[popup]]
 - [[tooltip]]
 
-[[Layouts]]
+#### [[Layouts]]
 - [[vertical]]
 - [[horizontal]]
 - [[grid]]
