@@ -1,4 +1,4 @@
-# test
+# Table of Contents
 [[Home]]
 
 [[Features]]
