@@ -14,8 +14,8 @@ A screen file is defined in YAML, and has the following top-level properties:
 This is a unique ID for the screen file, and is how YUI will identify the screen at runtime. The `id` property should match the filename, without the extension.
 
 #### **`file_type`**
-**Type**: `screen` `resources` or `interaction`<br/>
-The `file_type` helps YUI understand what kind of file it is looking at, and can help catch certain errors where you might refer to the wrong kind of file accidentally.
+**Type**: `screen`<br/>
+The `file_type` helps YUI understand what kind of file it is looking at, and can help catch certain errors where you might refer to the wrong kind of file accidentally. A Screen file should always have `file_type: screen`.
 
 #### **`import`**
 **Type**: Array of file path strings<br/>
