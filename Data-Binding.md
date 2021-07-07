@@ -72,7 +72,7 @@ In this case, the `character_state` value on the data context could be any strin
 
 #### **`then`/`else`**
 **Type**: string/number<br/>
-`then` and `else` can be used in conjunction with the `equals` `is_not` and `is_none` properties described above, and can be used to easily convert the resulting boolean value into a different string or number. For example, you might want to convert that `true` or `false` into the name of an sprite for use in an [`image`](Image) element:
+`then` and `else` can be used in conjunction with the `equals` `is_not` and `is_none` properties described above, and can be used to easily convert the resulting boolean value into a different string or number. For example, you might want to convert that `true` or `false` into the name of a sprite for use in an [`image`](Image) element:
 
     type: image
     sprite: { path: health, equals: 0, then: spr_player_dead, else: spr_player_alive }
