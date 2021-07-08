@@ -1,0 +1,1 @@
+NOTE: Themes don't really work yet! You can edit the default theme in the [YuiTheme](https://github.com/shdwcat/YUI/tree/main/scripts/YuiTheme) file, but there isn't an easy way to define your own yet!
