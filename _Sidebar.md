@@ -4,25 +4,19 @@
 
 #### Concepts
 
-<ul>
-<li>[[YUI Files]]
-  <ul>
-    <li>[[Screens]]</li>
-    <li>[[Resources]]</li>
-  </ul>
-</li>
-<li>[[Live Reload]]</li>
-<li>[[Data Binding]]</li>
-<li>[[Selection Scopes]]</li>
-<li>[[Events]]
-  <ul><li>[[Hotspots]]</li></ul>
-</li>
-<li>[[Interactions]]
-  <ul><li>[[Drag and Drop]]</li></ul>
-</li>
-<li>[[Themes]]</li>
-<li>[[Templates]] (Custom Widgets)</li>
-</ul>
+- [[YUI Files]]
+  - [[Screens]]
+  - [[Resources]]
+- [[Live Reload]]
+- [[Data Binding]]
+- [[Selection Scopes]]
+- [[Events]]
+  - [[Hotspots]]
+- [[Interactions]]
+  - [[Drag and Drop]]
+- [[Themes]]
+- [[Templates]] (Custom Widgets)
+  - [[Fragments]]
 
 #### Game Objects
 - [`o_yui_screen`](o_yui_screen)
