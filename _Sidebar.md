@@ -35,7 +35,7 @@
 - [[What about ___?]]
 
 #### [[Layouts]]
-- [[vertical]]
+- [`vertical`](layouts/vertical)
 - [[horizontal]]
 - [[grid]]
 - [[canvas]]
