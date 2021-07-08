@@ -5,7 +5,7 @@ A `button` element creates a clickable button in the UI, with a background image
 TODO
 
 ## Required Properties
-`content` or `bg_sprite` (TODO: should also support only `bg_color`)
+`content` *or* `bg_sprite` (TODO: should also support only `bg_color`)
 
 ## Core Properties
 
