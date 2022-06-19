@@ -23,7 +23,7 @@ As of YUI version 0.2.0, there are some differences from standard [YAML](https:/
 
 ## YUI File Types
 
-YUI currently has three different file types you can use:
+YUI currently has four different file types you can use:
 
 - [[Screens]]<br/>
   A Screen file defines a top-level chunk of UI that you can add to your game. You might have a Main Menu screen, and Options screen, an Inventory screen, etc.
