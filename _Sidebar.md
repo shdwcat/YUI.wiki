@@ -46,4 +46,4 @@
 - [[horizontal]]
 - [[grid]]
 - [[canvas]]
-- [[overlay]]
+- [[radial]]
