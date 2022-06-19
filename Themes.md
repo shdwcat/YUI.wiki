@@ -3,10 +3,10 @@ A Theme file defines default text, element, and widget styles to be used for wit
 The Example Project includes two themes that you can browse here:<br/>
 https://github.com/shdwcat/YUI/tree/main/datafiles/YUI/Themes
 
-## The Default Theme
+### The Default Theme
 The YUI package comes with a [default theme](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Themes/default.yui) which will be used automatically, until you decide to edit it or use a different theme.
 
-## Using Custom Themes
+### Using Custom Themes
 You're not limited to using a single theme for your whole game! You can define multiple themes by creating additional theme files, and you can even mix and match themes within the same [Screen](Screens).
 
 In order to change the theme for an element, you simply set the `theme` property to the name of the theme you want to use:
@@ -79,3 +79,46 @@ text_style: title
 And that `text` will use the `font` and `color` defined in the text style.
 
 The default theme defines `body` `title` and `subtitle` text styles, by you can add your own or replace these if you want. Note that the default value for `text_style` on a `text` element is `body`, so if you want to change that you should use an element style (see above) to change the default value to the default text style name of your choice.
+
+
+## Understanding Theme Value Priority
+
+When defining a theme for a [widget](Custom Widgets) (whether it's a [Template](Templates) or [Fragment](Fragments)), it's important to understand the priority for values when the widget theme and the element theme for the root element of the widget specify the same property.
+
+The general rule is: The most *specific* value is used.
+
+For example:
+```yaml
+    // attack_button definition
+    type: fragment
+    content:
+      type: button
+      border_color: grey
+      content: Attack!
+```
+```yaml
+    // theme definition
+    button:
+      border_color: green
+
+    attack_button:
+      border_color: red
+```
+```yaml
+    // using an instance of attack_button in an actual UI
+    type: attack_button
+```
+
+...what color is the border?
+
+There are actually five different places the value for `border_color` could be set in this situation!
+* the `border_color` set on the **instance** of the **`attack_button`** widget
+* the `border_color` set in the **theme** for **`attack_button`**
+* the `border_color` set in the **widget definition** for **`attack_button`**
+* the `border_color` set in the **theme** for **`button`**
+* the default value of `border_color` defined in the `YuiButtonElement` source code (which is actually `undefined`)
+
+The above list is in fact the order that they apply in: the value on a specific instance has the highest priority. Then YUI looks for the theme for that specific widget, then the definition of that widget, then the theme for the element type (`button` in this case) and lastly the default value that is set in the YUI source code.
+
+Generally you shouldn't really have to think about this, as the intent is for it to do what you would *intuitively* expect to happen if you didn't understand how it actually worked ;)
+
