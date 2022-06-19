@@ -8,9 +8,7 @@ Getting game data into the UI is easy thanks to a simple and flexible data bindi
 Many UI frameworks are fun to use until you have to do drag and drop and suddenly everything gets very complicated! YUI handles all the hard parts for you--in fact, you don't even have to write code to use drag and drop! In YUI, drag and drop is a type of *interaction*, and you can define custom drag and drop behavior in an interaction definition file. This includes when drag and/or drop should be allowed, what to render when dragging, what to render on drop targets, what script to call when you drop, and even what script to call if the drop is cancelled.
 
 ## Customizable Theme
-NOTE: Feature still in progress
 YUI is built to support themeing your UIs, which means you can easily set up button sprites, default fonts, background and border colors, and many other properties in a theme file. You can use multiple themes throughout your project, and quickly make changes to an entire UI just by changing editing theme properties.
 
 ## Widget Template System
-NOTE: Feature still in progress
-YUI has a powerful widget template system, which allows you to create re-usable chunks of UI and insert them into other portions of UI very easily. Widget templates support defining your own custom properties, which allows you to encapsulate internal widget behavior in an easily understandable way. 
+YUI has a powerful widget template system, which allows you to create re-usable chunks of UI and insert them into other portions of UI very easily. Widget templates support defining your own custom properties and events, which allows you to encapsulate internal widget behavior in an easily understandable way. 
