@@ -27,6 +27,6 @@ Note that the fragment doesn't have `elements` even though it's required to be s
 Two things to notice:
 * The actual panel elements are set where the Fragment is *used*
 * We can actually override any of the values set on the `content` root in the fragment definition
-  * You might wonder why we'd even *use* `main_panel` here when we're overriding the one `padding` value that `main_panel` sets. Well, the reason is that `main_panel` actually gets one more value (`background`) set in the Default [Theme](Themes)!
+  * You might wonder why we'd even *use* `main_panel` here when we're overriding the one `padding` value that `main_panel` sets. Well, the reason is that `main_panel` actually gets one more value (`background`) set in the default [Theme](Themes)!
 
 As with [[Templates]], using a fragment is as simple as importing the file the fragment is defined in and setting the `type` property of something in your YUI file to the name of the fragment [resource](Resources).
