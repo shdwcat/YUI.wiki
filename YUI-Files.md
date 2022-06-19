@@ -14,18 +14,25 @@ That said, the library YUI uses to read YAML files, [SNAP](https://github.com/Ju
 
 Also one very important thing to remember about YAML is that it doesn't support **tabs**! You must use spaces for indentation.
 
+## Differences from Standard YAML
+
+As of YUI version 0.2.0, there are some differences from standard [YAML](https://yaml.org/):
+* Comments are now indicated using `//` (similar to JSON)
+* `#` can be used anywhere, such as for declaring a color via hex format, e.g. `#33FF33`
+* `@` and <code>`</code> characters are no longer reserved.
+
 ## YUI File Types
 
 YUI currently has three different file types you can use:
 
 - [[Screens]]<br/>
-  Extension: `.yui`<br/>
   A Screen file defines a top-level chunk of UI that you can add to your game. You might have a Main Menu screen, and Options screen, an Inventory screen, etc.
 
+- [[Themes]]<br/>
+  A theme file lets you customize how [[Elements]] and [[Widgets]] (including your own!) are displayed, by overriding default values for colors, padding, spacing, fonts, and more.
+
 - [[Resources]]<br/>
-  Extension: `.yui`<br/>
   A Resources file defines re-usable portions of UI such as [[Templates]], [[Fragments]], and other types of resources. Resources files can be [imported](Importing-resources) into Screen files and other Resources files.
 
 - [Interactions](Interaction-file)<br/>
-  Extension: `.yaml`<br/>
-  An Interaction file defines the custom behavior of a specific YUI Interaction such as [[Drag and Drop]]. See the [[Interactions]] page for more information.
+  An Interaction file defines the custom behavior of a specific YUI Interaction such as [[Drag and Drop]] or [[Element Drag]]. See the [[Interactions]] page for more information.
