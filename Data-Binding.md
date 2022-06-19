@@ -40,7 +40,7 @@ As described in the `panel` example above, the data context for a `panel`'s temp
 
 So far the examples have only shown that you can bind to a single variable on the data context, but in fact there is a whole [[YuiScript]] scripting language that you can use when setting values on an element.
 
-For example, what if we'd like our Health text element to draw the text in red when the player's health is low?
+For example, what if we'd like our health `text` element to draw the text in red when the player's health is low?
 
 ```yaml
 type: text
