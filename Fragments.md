@@ -7,9 +7,9 @@ resources:
       type: panel
       padding: 10
 </pre>
-This is a *really* simple fragment, where the content is a single element with *one* of its properties set, that we'd like to re-use simply to save us the effort of typing out those properties every time we want a panel with a background and the desired padding. It also means that if we decided to change what our `main_panel` should look like, we can change that in this one place rather than having to go hunt down each time we'd made a panel with these properties.
+This is a *really* simple fragment, where the content is a single element with *one* of its properties set, that we'd like to re-use. It also means that if we decided to change what our `main_panel` should look like, we can change that in this one place rather than having to go hunt down each time we'd made a panel with these properties.
 
-Note that the fragment doesn't have `elements` even though it's required to be set for a panel -- that's because, as with [[Templates]], when you use a fragment you can override any of its properties. Here's one place where the `main_panel` is used in the [`welcome_screen`](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Screens/welcome_screen.yui) from the Example Project:
+Note that the fragment doesn't have `elements` specified even though `panel` requires that property to be set -- that's because, as with [[Templates]], when you use a fragment you can override any of its properties in that place. Here's one place where the `main_panel` is used in the [`welcome_screen`](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Screens/welcome_screen.yui) from the Example Project:
 
 ```yaml
     - type: main_panel // this is an example of a YUI fragment,
