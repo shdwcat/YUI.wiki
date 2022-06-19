@@ -1,4 +1,4 @@
-A Fragment is a [Resource](Resources) whose content is just an [Element](Elements) that you'd like to re-use in multiple places. For example, here's the [`main_panel`](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Templates/main_panel.yui) Fragment from the Example Project:
+A Fragment is a [Resource](Resources) whose content is just an [Element](Elements) that you'd like to re-use in multiple places. For example, here's the [`main_panel`](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Templates/main_panel.yui) fragment from the Example Project:
 <pre>
 resources:
   main_panel:
@@ -24,8 +24,8 @@ Note that the fragment doesn't have `elements` even though it's required to be s
       elements:
         ... // the actual elements get set here!
 ```
-Two things to notice:
-* The actual panel elements are set where the Fragment is *used*
+There are two more things worth noting here:
+* The actual `panel` `elements` are set where the fragment is *used*
 * We can actually override any of the values set on the `content` root in the fragment definition
   * You might wonder why we'd even *use* `main_panel` here when we're overriding the one `padding` value that `main_panel` sets. Well, the reason is that `main_panel` actually gets one more value (`background`) set in the default [Theme](Themes)!
 
