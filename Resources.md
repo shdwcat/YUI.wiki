@@ -6,7 +6,7 @@ A Resources file is defined in YAML, and has the following top-level properties:
 
 #### **`file_type`**
 **Type**: `resources`<br/>
-The `file_type` helps YUI understand what kind of file it is looking at, and can help catch certain errors where you might refer to the wrong kind of file accidentally. A Resources file should always have `file_type: resources`.
+The `file_type` helps YUI understand what kind of file it is looking at, and can help catch certain errors where you might refer to the wrong kind of file accidentally. A Resources file **must** always have `file_type: resources`.
 
 #### **`import`**
 **Type**: Array of file path strings<br/>
