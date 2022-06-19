@@ -45,7 +45,7 @@ For example, what if we'd like our health `text` element to draw the text in red
 ```yaml
 type: text
 text: @health
-color: @health < 25 ? red : white
+color: @health < 25 then red else white // then/else is equivalent to the ?: operator in GML
 ```
 
 Yep, you can put an expression in there and YUI will evaluate that expression and use the result!
