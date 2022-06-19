@@ -6,8 +6,11 @@ All Elements have a set of [[Shared Properties]].
 
 * [[panel]]
 * [[text]]
+* [[text_input]]
 * [[image]]
+* [[border]]
 * [[button]]
+* [[popup]]
+* [[viewport]]
 * [[switch]]
 * [[data_template]]
-* [[popup]]
