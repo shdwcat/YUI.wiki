@@ -1,7 +1,5 @@
 A Screen file defines a top-level chunk of UI that you can add to your game. You might have a Main Menu screen, and Options screen, an Inventory screen, etc.
 
-For performance reasons, you will want to only have as few screens active at a time as possible, so try to put as much of your UI into a single screen as you can!
-
 The Example Project has several screens that you can browse here:<br/>
 https://github.com/shdwcat/YUI/tree/main/datafiles/YUI/Screens
 
