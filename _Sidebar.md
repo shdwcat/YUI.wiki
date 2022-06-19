@@ -12,10 +12,11 @@
 - [[Data Binding]]
 - [[Selection Scopes]]
 - [[Events]]
-  - [[Hotspots]]
 - [[Interactions]]
   - [[Drag and Drop]]
-- [[Templates]] (Custom Widgets)
+  - [[Element Drag]]
+- [[Custom Widgets]]
+  - [[Templates]]
   - [[Fragments]]
 
 #### Game Objects
