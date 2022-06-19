@@ -7,6 +7,7 @@
 - [[YUI Files]]
   - [[Screens]]
   - [[Resources]]
+  - [[Themes]]
 - [[Live Reload]]
 - [[Data Binding]]
 - [[Selection Scopes]]
@@ -14,7 +15,6 @@
   - [[Hotspots]]
 - [[Interactions]]
   - [[Drag and Drop]]
-- [[Themes]]
 - [[Templates]] (Custom Widgets)
   - [[Fragments]]
 
