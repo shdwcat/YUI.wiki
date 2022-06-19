@@ -9,7 +9,7 @@ Wouldn't it be nice if we could replace the `"100"` with the actual health of ou
 
 ```yaml
 type: text
-text: @health // that's more like it
+text: @health // that's more like it!
 ```
 
 By switching the value of `text` to `@health` instead of the literal string `"100"`, that tells YUI to use the `health` variable on the current data context as the value for `text`.  Assuming the current data context is the player object, then this text element will now display the `health` variable of the player.
