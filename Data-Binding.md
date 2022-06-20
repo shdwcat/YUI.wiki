@@ -34,7 +34,7 @@ One thing to note here, is that when using the `panel` like this, the data conte
 
 Simply put, the data context is the reference to the data from your game that you want to display in a screen, and so it acts as the default *context* for all data bindings in that screen. This will generally be a GameMaker **object** or **struct**, such as your player object. You set the data context for a [Screen](Screens) via the `data_context` variable on the associated [`yui_document`](yui_document) object for that screen in the room. The general idea is that you can configure this data context per screen, and then as you update the various variables on the data context object/struct according to your game logic the UI will *automatically* update to display that information *every frame*, thanks to the data binding system. Set it and forget it!
 
-As described in the `panel` example above, the data context for a `panel`'s template will automatically change to match the each item. You can also manually change the data context for an element via the `data_source` [shared property](Shared-Properties). This can be useful if your data context has variables which are themselves important structs.
+As described in the `panel` example above, the data context for a `panel`'s `template` will automatically change to match the each item. You can also manually change the data context for an element via the `data_source` [shared property](Shared-Properties). This can be useful if your data context has variables which are themselves important structs or game objects.
 
 ### Advanced Data Binding: YuiScript
 
