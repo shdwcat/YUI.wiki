@@ -1,3 +1,5 @@
+# [!] Needs Update for 0.3.0 [!]
+
 A `switch` element allows you to conditionally render different UI based on a [[data binding]]. For example, you may want to render one thing if a value in your game data is `true`, or another if it's `false`. `switch` also supports strings, so you might want to switch on something like `left`/`right` or `top`/`bottom`.
 
 ## Example
