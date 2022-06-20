@@ -1,7 +1,9 @@
 ## Table of Contents
 [[Home]]<br/>
 [[Features]]<br/>
-**Concepts**
+
+### Concepts<br/>
+
 - [[YUI Files]]
   - [VS Code Syntax Highlighting](https://github.com/shdwcat/YUI/wiki/YUI-Files#syntax-highlighting-in-vs-code)
   - [[Screens]]
@@ -24,7 +26,7 @@
   - [[Drag and Drop]]
   - [[Element Drag]]
 
-**[[Elements]]**
+### [[Elements]]
 - [[Shared Properties]]
 - [[Shared Events]]
 * [[panel]]
@@ -45,7 +47,7 @@
 * [[data_template]]
 - [[What about ___?]]
 
-**[[Built-in Widgets]]**
+### [[Built-in Widgets]]
 * [[checkbox]]
 * [[dropdown_menu]]
 * [[menu]]
@@ -56,6 +58,6 @@
 * [[switcher]]
 * [[child_window]]
 
-**Game Objects**
+### Game Objects
 - [`yui_document`](yui_document)
 - [`yui_game_item`](yui_game_item)
