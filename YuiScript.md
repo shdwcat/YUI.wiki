@@ -14,7 +14,7 @@ tooltip: @@ 'Tip: ' + @tip_text // escape syntax
 Most of the time you will naturally use one of the signifier characters at the start of an expression, but there are a few cases (such as event handlers) where you will need to use the `@@` escape syntax.
 
 ## Identifiers
-Identifiers are how you refer to values that exist elsewhere: in game data (`@`), slot values (`$`), resources (`&`) or script functions (by name).
+Identifiers are how you refer to values that exist elsewhere: in game data (`@`), slot values (`$`), and resources (`&`).
 
 ### `@` Data Binding
 The `@` character lets you bind to data on the current [Data Context](https://github.com/shdwcat/YUI/wiki/Data-Binding#so-whats-the-data-context-exactly). For example, if the current data context is your player object, you might use `@health` to bind to the `health` variable on the player object.
