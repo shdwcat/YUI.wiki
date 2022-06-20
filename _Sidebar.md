@@ -20,12 +20,6 @@
   - [[Templates]]
   - [[Fragments]]
 
-### Game Objects
-- [`yui_document`](yui_document)
-- Advanced
-  - [`yui_game_item`](yui_game_item)
-* [`o_yui_screen`](o_yui_screen)
-
 ### [[Elements]]
 - [[Shared Properties]]
 * [[panel]]
@@ -55,3 +49,7 @@
 * [[slide_toggle]]
 * [[switcher]]
 * [[child_window]]
+
+### Game Objects
+- [`yui_document`](yui_document)
+- [`yui_game_item`](yui_game_item)
