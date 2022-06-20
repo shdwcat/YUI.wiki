@@ -1,3 +1,5 @@
+# [!] Needs Update for 0.3.0 [!]
+
 A 'text' element draws text, naturally. YUI uses scribble to draw text, and thus supports all the inline formatting that scribble supports. It does not yet support all the functions you can call on scribble text elements.
 
 ## Shortcuts
