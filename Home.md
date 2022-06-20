@@ -12,7 +12,8 @@ Notable features:
 - Powerful [[Drag and Drop]] feature built in (no coding!)
 
 Future features:
-- [[Animation]] (slide/fade/etc)
+- Animation (slide/fade/etc)
+- In Game Editor?
 
 ### OK, where do I start?
 You can either clone the Example Project (this repo) to play around with it, or import the latest package from the [Releases](https://github.com/shdwcat/YUI/releases) page.
