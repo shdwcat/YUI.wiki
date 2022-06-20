@@ -30,11 +30,12 @@
 - [[Shared Properties]]
 - [[Shared Events]]
 * [[panel]]
-  * [[vertical]]
-  * [[horizontal]]
-  * [[grid]]
-  * [[canvas]]
-  * [[radial]]
+  * [Layouts](https://github.com/shdwcat/YUI/wiki/panel#layouts)
+    * [vertical](https://github.com/shdwcat/YUI/wiki/panel#verticalhorizontal)
+    * [horizontal](https://github.com/shdwcat/YUI/wiki/panel#verticalhorizontal)
+    * [canvas](https://github.com/shdwcat/YUI/wiki/panel#canvas)
+    * [grid](https://github.com/shdwcat/YUI/wiki/panel#grid)
+    * [radial](https://github.com/shdwcat/YUI/wiki/panel#radial)
 * [[text]]
 * [[text_input]]
 * [[image]]
