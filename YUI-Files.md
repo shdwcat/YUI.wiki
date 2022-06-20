@@ -21,6 +21,12 @@ As of YUI version 0.2.0, there are some differences from standard [YAML](https:/
 * `#` can be used anywhere, such as for declaring a color via hex format, e.g. `#33FF33`
 * `@` and <code>`</code> characters are no longer reserved.
 
+### Syntax Highlighting in VS Code
+
+Since YUI's version of YAML is different than the standard, there is syntax highlighting extension available for editing .yui files in Visual Studio Code:
+
+[YUI VS Code Support](https://marketplace.visualstudio.com/items?itemName=shdwcat.yui-vs-code-support) (at marketplace.visualstudio.com)
+
 ## YUI File Types
 
 YUI currently has four different file types you can use:
