@@ -130,7 +130,7 @@ GML's Bitwise and, or and shift operators are **not** supported.
 #### String Concatenation
 When using the standard `+` operator, if the value on either the left or right side of the operator is a string, YuiScript will *automatically* convert the other to a string and concatenate the result.
 
-However, sometimes *neither* side is a string, but you want to concatenate the result anyway. For that, you can use the `$+` string concatenation operator:
+However, sometimes *neither* side is a string, but you want to concatenate the result as a string anyway. For that, you can use the `$+` string concatenation operator:
 * `10 $+ 200` will result in the string `"10200"`
 * `@left $+ @right` will convert both `@left` and `@right` to strings and then concatenate them
 
@@ -140,7 +140,7 @@ The second example illustrates a more common case where you might use this, beca
 Calling functions in YuiScript is fairly simple, but first we should be clear about what kind of functions we can call:
 * Runtime Functions - the functions built into GML, such as [`string_format`](https://manual.yoyogames.com/index.htm#t=GameMaker_Language%2FGML_Reference%2FStrings%2Fstring_format.htm)
 * Script Functions - the functions you add via Script Assets, such as `yui_log` (added by YUI, among others)
-* Methods - these are functions defined on objects and structs within the game, such as in a struct declaration or constructor function
+* [Methods](#Calling-Methods) - these are functions defined on objects and structs within the game, such as in a struct declaration or constructor function. See the GMS Manual on [Method Variables](https://manual.yoyogames.com/index.htm#t=GameMaker_Language%2FGML_Overview%2FMethod_Variables.htm) if you're unsure what this means.
 * [Arrow Functions](#Arrow-Functions) - these are functions you define (and call) directly within YUI (see below)
 
 The first two kinds of functions are the simplest to use, as you do it the same way you would in GML:
@@ -155,6 +155,27 @@ type: button
 content: @health >> string_format(0, 0)
 ```
 What `>>` means is to take the value on the left and *insert* it as the first parameter to the method call on the right. `string_format(@health, 0, 0)` and `@health >> string_format(0, 0)` function exactly the same. But conveniently, now the first character of the expression is a signifier character, so we no longer have to use `@@` escape syntax to call the function on our `@health` value.
+
+You can also easily chain function calls with `>>`:
+```yaml
+on_click: @health >> string_format(0, 0) >> yui_log()
+```
+
+### Calling Methods
+Now that we've seen how to call runtime functions and script functions, calling methods works just about how you'd expect:
+```yaml
+type: button
+content: Attack!
+on_click: @attack(@current_target)
+```
+The button defined above will call the `attack()` method on the current [Data Context](https://github.com/shdwcat/YUI/wiki/Data-Binding#so-whats-the-data-context-exactly), and pass the value of `@current_target` as the first parameter. You can use call syntax on anything that evaluates to a method:
+* `@weapon.attack(@current_target)`
+* `$weapon.attack(@current_target)`
+
+#### Important note about `static` methods
+There is one important thing to be careful about when calling methods: if the method you want to call is [`static`](https://manual.yoyogames.com/index.htm#t=GameMaker_Language%2FGML_Overview%2FFunctions%2FStatic_Variables.htm&rhsearch=constructor&rhhlterm=constructor), the function won't be called with the correct scope, which means accessing variables inside that function is likely to fail. If your method doesn't access local variables, then this is fine, but if your method *does* access local variables, don't use the `static` keyword with it.
+
+### Arrow Functions
 
 ## Handling Events
 TODO
