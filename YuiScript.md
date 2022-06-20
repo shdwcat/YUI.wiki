@@ -1,7 +1,7 @@
 **YuiScript** is a mini scripting language embedded in YUI, which enables you to create advanced [[data binding]] and [template](templates) behavior. At a basic level it's very similar to the GML you use in the rest of GameMaker, with some small differences either for convenience or due to limitations.
 
 ### Using YuiScript In a `.yui` File
-When you want to use YuiScript to define a value in a .yui file, you need to use an expression that begins with one of the three **signifier** characters, `@` `$` and `&`, that tell YUI to treat the value as a YuiScript expression, **OR** use the `@@` escape syntax to use an expression that doesn't start with one of the signifier chatacters. For example:
+When you want to use YuiScript to define a value in a .yui file, you need to use an expression that begins with one of the three **signifier** characters, `@` `$` and `&`, that tell YUI to treat the value as a YuiScript expression, **or** use the `@@` escape syntax to use an expression that doesn't start with one of the signifier characters. For example:
 
 ```yaml
 type: button
@@ -88,7 +88,7 @@ Resources are a simple and powerful way to declare values or data in one place a
 
 You can use `.` and `[]` with resource values in the same way as with [`@` data bindings](#-data-binding).
 
-## General Operators
+## Supported Operators
 TODO
 
 ## Calling Functions
