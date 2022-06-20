@@ -30,8 +30,8 @@ You can also use `[]` to access struct variables dynamically:
 * `@inventory[@category]` would resolve `@category` to a value, and then access the variable with that name on the `inventory` struct.
   * **Note**: Unlike GML which requires you to use the `[$]` accessor to access struct variables dynamically, YuiScript can automatically detect whether a value is a struct or array and use the correct accessor for you.
 
-Finally, you can use `@` by itself to refer to the current data context object or struct itself:
-* `text: @` would set the `text` value to the current data context itself (as a string)
+Finally, you can use `@` on its own to refer to the current data context itself:
+* `text: @` would set the `text` value to the current data context (as a string)
 
 ### `$` Slot Values
 
