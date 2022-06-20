@@ -5,6 +5,7 @@
 ### Concepts
 
 - [[YUI Files]]
+  - [VS Code Syntax Highlighting](https://github.com/shdwcat/YUI/wiki/YUI-Files#syntax-highlighting-in-vs-code)
   - [[Screens]]
   - [[Resources]]
   - [[Themes]]
