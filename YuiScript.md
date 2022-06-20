@@ -107,18 +107,34 @@ Resources are a simple and powerful way to declare values or data in one place a
 You can use `.` and `[]` with resource values in the same way as with [`@` data bindings](#-data-binding).
 
 ## Supported Operators
-YUI Supports the following operators (from tightest precedence to loosest)
+YUI Supports the following operators (from tightest precedence to loosest):
 
 |Prec|Operator|Description|Associates|
 |----|--------|-----------|----------|
-|`()``[]``.`|
-|``|||||
-|``|||||
-|``|||||
-|``|||||
-|``|||||
-|``|||||
-|``|||||
+|1|`()` `[]` `.` `>>`|Grouping, Subscript, [Method Call](#Calling-Functions)|Left|
+|2|`!`|Not|Right|
+|3|`*` `/`|Multiple Divide|Left|
+|4|`+` `-`|Add Subtract|Left|
+|5|`$+`|[String Concatenation](#String-Concatenation)|Left|
+|6|`<` `<=` `>` `>=`|Comparison|Left|
+|7|`==` `!=`|Equality|Left|
+|8|`and`|Logical And|Left|
+|0|`or`|Logical Or|Left|
+|10|`then`+`else`|Conditional (equivalent to `?:` in GML)|Right|
+|11|`=`|[Assignment](#Assigning-Values)|Right|
+|12|`=>`|[Arrow Functions](#Arrow-Functions)|Left|
+|13|<code>&#124;</code>|[Directives](#Directives-Advanced)|Left|
+
+GML's Bitwise and, or and shift operators are **not** supported.
+
+#### String Concatenation
+When using the standard `+` operator, if the value on either the left or right side of the operator is a string, YuiScript will *automatically* convert the other to a string and concatenate the result.
+
+However, sometimes *neither* side is a string, but you want to concatenate the result anyway. For that, you can use the `$+` string concatenation operator:
+* `10 $+ 200` will result in the string `"10200"`
+* `@left $+ @right` will convert both `@left` and `@right` to strings and then concatenate them
+
+The second example illustrates a more common case where you might use this, because you might not even *know* whether either `@left` or `@right` will be a string.
 
 ## Calling Functions
 TODO
@@ -127,4 +143,7 @@ TODO
 TODO
 
 ## Assigning Values
+TODO
+
+## Directives (Advanced)
 TODO
