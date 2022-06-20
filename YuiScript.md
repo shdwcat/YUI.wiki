@@ -20,7 +20,8 @@ Most of the time you will naturally use one of the signifier characters at the s
 [Supported Operators](#Supported-Operators)<br/>
 [Calling Functions](#Calling-Functions)<br/>
 [Handling Events](#Handling-Events)<br/>
-[Assigning Values](#Assigning-Values)
+[Assigning Values](#Assigning-Values)<br/>
+[Directives (Advanced)](#Directives-Advanced)<br/>
 
 ## Keywords
 YUI supports the following keywords:
@@ -140,7 +141,7 @@ YUI Supports the following operators (from tightest precedence to loosest):
 
 |Prec|Operator|Description|Associates|
 |----|--------|-----------|----------|
-|1|`()` `[]` `.` `>>`|Grouping, Subscript, [Method Call](#Calling-Functions)|Left|
+|1|`()` `[]` `.` [`>>`](#Calling-Functions)|Grouping, Subscript, [Method Call](#Calling-Functions)|Left|
 |2|`!`|Not|Right|
 |3|`*` `/`|Multiple, Divide|Left|
 |4|`+` `-`|Add, Subtract|Left|
@@ -264,4 +265,22 @@ If you try to perform an invalid assignment, YUI will give you an error (usually
 An important thing to keep in mind about YuiScript is that there are **no local variables**. You cannot do `var name = 'Alice'`, for example.
 
 ## Directives (Advanced)
-TODO
+There are a handful of advanced YUI features available via the `|` **directive** operator.
+The syntax for using the `|` directive operator is:
+
+`@some_yui_expression | directive1, directive2, etc`
+
+The supported directives are:
+
+|Directive|Description|
+|---------|-----------|
+|`trace`|
+|`trace`|
+|`trace`|
+|`trace`|
+
+Essentially, a YUI expression goes on the left, and then to the right of `|` you can put a comma separated list of directive names.
+
+The `|` directive operator has the *lowest* precedence of all operators, which means it will evaluate *everything* to the left of the `|` before evaluating the directives themselves. You can target a directive more precisely by placing the full directive expression in parentheses:
+
+`(obj_player|gm_object).health` - accesses the `health` variable on the `obj_player` instance by its object name (equivalent to `obj_player.health` in GML)
