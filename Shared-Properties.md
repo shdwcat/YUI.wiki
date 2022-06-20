@@ -1,3 +1,5 @@
+# [!] Needs Update for 0.3.0 [!]
+
 All elements have some shared properties:
 
 |Property|Type|Default Value|Bindable?|Required?|Description|
