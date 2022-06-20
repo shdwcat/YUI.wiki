@@ -13,7 +13,7 @@ Notable features:
 
 Future features:
 - Animation (slide/fade/etc)
-- In Game Editor?
+- In Game Editor(?)
 
 ### OK, where do I start?
 You can either clone the Example Project (this repo) to play around with it, or import the latest package from the [Releases](https://github.com/shdwcat/YUI/releases) page.
