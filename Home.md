@@ -9,7 +9,7 @@ Notable features:
 - Flexible and powerful [[Data Binding]] and [scripting](YuiScript) system to get your game data into the UI
 - [Template](Templates) system lets you design and re-use [[custom widgets]]
 - [Theme](Themes) system and widget styles
-- Powerful [[Drag and Drop]] feature built in (no coding!)
+- Powerful [[Drag and Drop]] feature built in (no coding necessary!)
 
 Future features:
 - Animation (slide/fade/etc)
