@@ -1,3 +1,5 @@
+## Overview
+
 A Template is a [Resource](Resources) you can define in order to create a re-usable chunk of UI with custom properties called 'slots'. Let's look at a simple example:
 
 ```yaml
@@ -58,3 +60,9 @@ You can even override the properties of the root element of the template. In the
 This also works for properties on the template root element that aren't explicitly defined in the template definition. For example, you could set the `border_color` property, even though that isn't explicitly set in the template slots definition. Basically, any properties that don't match one of the `slots` will get forwarded to the root element of the template. NOTE: If that property doesn't exist on the root element type, it will get ignored!
 
 That's really all there is to templates: define your `slots`, then use `$` to access slot values in the template's content. Very simple, but incredibly powerful when put to good use.
+
+## Advanced Usage
+### Item Templates
+TODO
+### Custom Events
+TODO
