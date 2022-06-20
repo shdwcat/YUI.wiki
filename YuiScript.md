@@ -22,11 +22,16 @@ The `@` character lets you bind to data on the current [Data Context](https://gi
 You can use `.` and `[]` to access struct values or array indexes, for example:
 * `@inventory.weapons` would refer to the `weapons` variable on the `inventory` struct of the data context
 * `@inventory.weapons[0]` would refer to the first item in the `weapons` array on the `inventory` struct
-You can use other identifiers with `[]`:
+
+You can even use *other* identifiers with `[]`:
 * `@inventory.weapons[@selected_weapon_index]` would resolve `@selected_weapon_index` to its value, and then use that value to access the `weapons` array
+
 You can also use `[]` to access struct variables dynamically:
 * `@inventory[@category]` would resolve `@category` to a value, and then access the variable with that name on the `inventory` struct.
   * **Note**: Unlike GML which requires you to use the `[$]` accessor to access struct variables dynamically, YuiScript can automatically detect whether a value is a struct or array and use the correct accessor for you.
+
+Finally, you can use `@` by itself to refer to the current data context object or struct itself:
+* `text: @` would set the `text` value to the current data context itself (as a string)
 
 ### `$` Slot Values
 
@@ -55,7 +60,7 @@ Here's the very simple definition of the built-in [[meter_bar]] widget:
 ```
 Here you can see how `$value` and so on are used to access the slot values for the slots defined in the `slots` section.
 
-You can use `.` and `[]` with slots the same as you can with [`@` data bindings](#-data-binding).
+You can use `.` and `[]` with slot values in the same way as with [`@` data bindings](#-data-binding).
 
 ### `&` Resource Values
 
@@ -81,7 +86,7 @@ text_input:
 ```
 Resources are a simple and powerful way to declare values or data in one place and refer to it in many other places.
 
-You can use `.` and `[]` with slots the same as you can with [`@` data bindings](#-data-binding).
+You can use `.` and `[]` with resource values in the same way as with [`@` data bindings](#-data-binding).
 
 ## General Operators
 TODO
