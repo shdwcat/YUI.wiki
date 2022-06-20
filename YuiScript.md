@@ -15,7 +15,7 @@ Most of the time you will naturally use one of the signifier characters at the s
 
 # Syntax
 [Keywords](#Keywords)<br/>
-[Literal Values](#Literal-Values)
+[Literal Values](#Literal-Values)<br/>
 [Identifiers](#Identifiers)<br/>
 [Supported Operators](#Supported-Operators)<br/>
 [Calling Functions](#Calling-Functions)<br/>
@@ -33,7 +33,32 @@ YUI supports the following keywords:
 |`true` `false` `undefined`|equivalent to the same in GML|
 
 ## Literal Values
-TODO
+
+In the Keywords section above you can see that using `true` `false` and `undefined` works the same in YuiScript as it does in GML, but we'll often need to use other kinds of literal values: Numbers, Strings, and Colors:
+
+### Numbers
+YuiScript supports decimal and integer numbers:
+* `123`
+* `4.56`
+* `0.789`
+**Note**: Currently the leading `0` is required in the last case, `.789` will not parse correctly. See [#17](https://github.com/shdwcat/YUI/issues/17).
+
+### Strings
+You can write string literals in a few different ways:
+* `'using single quotes'`
+* `` `using backticks` ``
+* `hello` - you can use an unquoted string without spaces if it doesn't match the name of a [Keyword](Keywords) or [Arrow Function](Arrow-Functions) parameter
+
+### Colors
+You can use standard [`#RRGGBB` hex format](https://www.w3schools.com/colors/colors_hexadecimal.asp) to use colors in YuiScript expressions, in the same way supported in GML (as of GameMaker 2022.2):
+
+`background: #FF0000` - will set the `background` property to a red color (in this case it's the same as the `c_red` GML constant)
+
+Some [element](Elements) properties also support including the alpha in the color value, in `#AARRGGBB` format:
+
+`border_color: #880000FF` - will set the `border_color` to the same blue as `c_blue` with alpha at 0.5.
+
+Check the element's property section to see if alpha is supported for a particular property.
 
 ## Identifiers
 Identifiers are how you refer to values that exist elsewhere: in game data (`@`), slot values (`$`), and resources (`&`).
