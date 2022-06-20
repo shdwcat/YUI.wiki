@@ -11,7 +11,6 @@
   - [[Themes]]
 - [[Live Reload]]
 - [[Data Binding]]
-  - [Events and Data Flow](Events)
 - [[YuiScript]]
   - [Keywords](https://github.com/shdwcat/YUI/wiki/YuiScript#Keywords)<br/>
   - [Literal Values](https://github.com/shdwcat/YUI/wiki/YuiScript#Literal-Values)<br/>
