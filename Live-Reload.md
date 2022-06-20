@@ -18,4 +18,4 @@ YUI needs to know where you *source* data files live, in your actual GMS2 projec
 
 That's it!
 
-If you clone the Example Project and run it, there will be a message at the bottom of the window that tells you whether Live Reload is configured correctly. You can verofy 
+If you clone the Example Project and run it, there will be a message at the bottom of the window that tells you whether Live Reload is configured correctly. You can use this to make sure you're doing the above steps correctly before trying it in your own project.
