@@ -3,7 +3,7 @@ All elements have some shared properties:
 |Property|Type|Default Value|Bindable?|Required?|Description|
 |--------|----|-------------|---------|---------|-----------|
 |`type`  |string|-|no|Required|The `type` property is what tells YUI what kind of element is being defined by the rest of the properties. The `type` value must either be a built in YUI type, or the name of an available [fragment](Fragments) or [template](Templates) resource.|
-|`id`    |string|An automatically generated ID identifying the element's place in the [[render tree]]|no||A unique ID for this element, which must be completely unique per screen. Specifying an ID is required for animation features (currently only [[button]] supports animation)|
+|`id`    |string|An automatically generated ID identifying the element's place in the [[render tree]]|no||A unique ID for this element, which must be completely unique per screen.|
 |`item_key`|[[{binding}]]|`undefined`|yes||TODO|
 |`visible`|boolean|`false`|yes||Controls whether an element is visible. An element that is not visible will not be rendered (and will not take up any layout space). Generally, you will use [[data binding]] to control element visibility based on game data in some way.|
 |`size`  |`auto`, `content`, or [[{size definition}]]|`auto`|no||`size` determines how the element takes up space in a [[panel]] [[layout]]. (NOTE: not consistently supported across elements yet)|
