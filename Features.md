@@ -1,7 +1,7 @@
 ## [[Live Reload]]
 Because YUI runs from data files, it can reload any changes you make to those files while the game is running. This allows very fast iteration, and you can even build out whole interfaces from scratch without restarting anything. It does require some quick configuration in order to find the source files on your computer.
 
-## Flexible [[Data Binding]]
+## [Flexible Data Binding](Data-Binding)
 Getting game data into the UI is easy thanks to a simple and flexible data binding system. This works similarly to many data binding patterns, such as in various web frameworks, or [WPF](https://docs.microsoft.com/en-us/dotnet/desktop/wpf/data/). One thing to remember in YUI is that data binding only goes *one way*, from the game to the UI. To get data from the UI back to the game, you have to call a script via an event.
 
 ## [[Drag and Drop]]
