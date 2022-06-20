@@ -3,13 +3,11 @@ A `panel` is a container for one or more child elements, and controls how the ch
 ## Using `elements`
 TODO
 
-## Using `path` and `template`
+## Using `elements` and `template`
 TODO
 
 ## Required Properties
-`elements`<br/>
-*or*<br/>
- `path` and `template`
+`elements`
 
 ## Core Properties
 
