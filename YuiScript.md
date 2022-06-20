@@ -188,7 +188,7 @@ Events are a bit special when it comes to handling them in YuiScript, because ev
     on_text_changed: text => @editable_text = text
 ```
 
-The `text_input` element has an `on_text_changed` event, and when that event occurs you want to be able to access the new text! To do that, we have to define an [Arrow Function](#Arrow-Functions)
+The `text_input` element has an `on_text_changed` event, and when that event occurs you want to be able to access the new text! To do that, we have to define an [Arrow Function](#Arrow-Functions).
 
 ### Arrow Functions
 
