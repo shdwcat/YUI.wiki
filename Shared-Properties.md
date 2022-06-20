@@ -6,8 +6,8 @@ All elements have some shared properties:
 |`id`    |string|An automatically generated ID identifying the element's place in the [[render tree]]|no||A unique ID for this element, which must be completely unique per screen.|
 |`item_key`|[[{binding}]]|`undefined`|yes||TODO|
 |`visible`|boolean|`false`|yes||Controls whether an element is visible. An element that is not visible will not be rendered (and will not take up any layout space). Generally, you will use [[data binding]] to control element visibility based on game data in some way.|
-|`size`  |`auto`, `content`, or [[{size definition}]]|`auto`|no||`size` determines how the element takes up space in a [[panel]] [[layout]]. (NOTE: not consistently supported across elements yet)|
-|`data_source`|[[Data Binding]] *or* resource ID of a [[Data Provider]] *or* inline [[Data Provider]]|-|yes||The `data_source` property allows you to change the data context for an element and its children. See [[Data Binding]] for more details.|
+|`size`  |`auto`, `content`, or [[{size definition}]]|`auto`|no||`size` determines how the element takes up space within the overall layout.|
+|`data_source`|[[Data Binding]]|-|yes||The `data_source` property allows you to change the data context for an element and its children. See [[Data Binding]] for more details.|
 |`tooltip`|string or YUI element|-|yes||Every element can display a tooltip when the cursor is placed over the element. The value can be a string, which will be converted to a [[text]] element, or another element (which could be a [[panel]] with more content!)
 |`tooltip_width`|number|`500`|no||The maximum width of the tooltip. If text is wider than this value, it will be wrapped|
 |`tooltip_placement`|[[tooltip_placement]]|`bottom_left`|yes||Controls where the tooltip is placed relative to the current element.|
