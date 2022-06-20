@@ -29,7 +29,7 @@ resources:
 
 Here we're defining a new template with the name: `play_pause_button`.
 
-The `slots` section then defines the custom properties we want to add and their default values. The default values can even be bindings!
+The `slots` section then defines the custom properties we want to add and their default values.
 
 The `template` section then defines the YUI element to use elsewhere, except that now in addition to the normal [[data binding]] options, we can also use the `$` [[YuiScript]] operator to bind to slot values. Note that you can use `$` within a binding in a *nested* element, such as in the example above when defining the `sprite` value for the `image` element used in the button's `content` property.
 
