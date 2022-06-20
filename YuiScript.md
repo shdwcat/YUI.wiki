@@ -113,19 +113,19 @@ YUI Supports the following operators (from tightest precedence to loosest):
 |----|--------|-----------|----------|
 |1|`()` `[]` `.` `>>`|Grouping, Subscript, [Method Call](#Calling-Functions)|Left|
 |2|`!`|Not|Right|
-|3|`*` `/`|Multiple Divide|Left|
-|4|`+` `-`|Add Subtract|Left|
+|3|`*` `/`|Multiple, Divide|Left|
+|4|`+` `-`|Add, Subtract|Left|
 |5|`$+`|[String Concatenation](#String-Concatenation)|Left|
 |6|`<` `<=` `>` `>=`|Comparison|Left|
 |7|`==` `!=`|Equality|Left|
 |8|`and`|Logical And|Left|
-|0|`or`|Logical Or|Left|
-|10|`then`+`else`|Conditional (equivalent to `?:` in GML)|Right|
+|9|`or`|Logical Or|Left|
+|10|`??` `then`+`else`|Nullish, Conditional (equivalent to `?:` in GML)|Right|
 |11|`=`|[Assignment](#Assigning-Values)|Right|
 |12|`=>`|[Arrow Functions](#Arrow-Functions)|Left|
 |13|<code>&#124;</code>|[Directives](#Directives-Advanced)|Left|
 
-GML's Bitwise and, or and shift operators are **not** supported.
+**Note**: [The GML bitwise operators](https://manual.yoyogames.com/index.htm#t=Additional_Information%2FBitwise_Operators.htm) are **not** supported.
 
 #### String Concatenation
 When using the standard `+` operator, if the value on either the left or right side of the operator is a string, YuiScript will *automatically* convert the other to a string and concatenate the result.
