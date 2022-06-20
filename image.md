@@ -1,3 +1,5 @@
+# [!] Needs Update for 0.3.0 [!]
+
 An 'image' element is how you draw GMS sprite assets in your UI.
 
 NOTE: Automatically animated sprites are not currently supported :(
