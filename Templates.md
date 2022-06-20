@@ -63,7 +63,7 @@ That's really all there is to templates: define your `slots`, then use `$` to ac
 
 #### Performance
 
-You may be wondering, how does using a template affect performance in GameMaker? The good news is that there is ***no performance cost*** at runtime. When YUI loads a screen and finds a template, it essentially inserts the template content directly into the screen at that point, and the inserts the slot values into all the places they are used. The result is the same as if you had simply written out all the YAML for the template and slot values yourself in each place.
+You may be wondering, how does using a template affect performance in GameMaker? The good news is that there is ***no performance cost*** at runtime. When YUI loads a screen and finds a template, it essentially inserts the template content directly into the screen at that point, and then inserts the slot values into all the places they are used. The result is the same as if you had simply written out all the YAML for the template and slot values yourself in each place.
 
 ## Advanced Usage
 ### Item Templates
