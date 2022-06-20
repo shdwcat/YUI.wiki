@@ -13,6 +13,7 @@
   - [Events and Data Flow](Events)
 - [[YuiScript]]
   - [Keywords](https://github.com/shdwcat/YUI/wiki/YuiScript#Keywords)<br/>
+  - [Literal Values](https://github.com/shdwcat/YUI/wiki/YuiScript#Literal-Values)<br/>
   - [Identifiers](https://github.com/shdwcat/YUI/wiki/YuiScript#Identifiers)<br/>
   - [Supported Operators](https://github.com/shdwcat/YUI/wiki/YuiScript#Supported-Operators)<br/>
   - [Calling Functions](https://github.com/shdwcat/YUI/wiki/YuiScript#Calling-Functions)<br/>
