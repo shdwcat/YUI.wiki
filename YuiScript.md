@@ -141,7 +141,7 @@ Calling functions in YuiScript is fairly simple, but first we should be clear ab
 * Runtime Functions - the functions built into GML, such as [`string_format`](https://manual.yoyogames.com/index.htm#t=GameMaker_Language%2FGML_Reference%2FStrings%2Fstring_format.htm)
 * Script Functions - the functions you add via Script Assets, such as `yui_log` (added by YUI, among others)
 * [Methods](#Calling-Methods) - these are functions defined on objects and structs within the game, such as in a struct declaration or constructor function. See the GMS Manual on [Method Variables](https://manual.yoyogames.com/index.htm#t=GameMaker_Language%2FGML_Overview%2FMethod_Variables.htm) if you're unsure what this means.
-* [Arrow Functions](#Arrow-Functions) - these are functions you define (and call) directly within YUI (see below)
+* [Arrow Functions](#Arrow-Functions) - these are functions you define (and call) directly within YUI (see [Handling Events](#Handling-Events))
 
 The first two kinds of functions are the simplest to use, as you do it the same way you would in GML:
 ```yaml
@@ -169,16 +169,45 @@ content: Attack!
 on_click: @attack(@current_target)
 ```
 The button defined above will call the `attack()` method on the current [Data Context](https://github.com/shdwcat/YUI/wiki/Data-Binding#so-whats-the-data-context-exactly), and pass the value of `@current_target` as the first parameter. You can use call syntax on anything that evaluates to a method:
-* `@weapon.attack(@current_target)`
-* `$weapon.attack(@current_target)`
+* `$attack(@current_target)` - slot values work also
+* `@weapon.attack(@current_target)` - using `.` (subscript) to access the `attack()` method on the `@weapon` struct (`[]` also works)
+* `@current_target >> @weapon.attack` - `>>` operator works with these as well
 
 #### Important note about `static` methods
 There is one important thing to be careful about when calling methods: if the method you want to call is [`static`](https://manual.yoyogames.com/index.htm#t=GameMaker_Language%2FGML_Overview%2FFunctions%2FStatic_Variables.htm&rhsearch=constructor&rhhlterm=constructor), the function won't be called with the correct scope, which means accessing variables inside that function is likely to fail. If your method doesn't access local variables, then this is fine, but if your method *does* access local variables, don't use the `static` keyword with it.
 
+## Handling Events
+The examples so far have shown how to run code when a button is clicked using the `on_click` property of the [`button`](Button) element. In fact, `on_click` is an [Event](Events), and it's just one of [several that elements can support](Shared-Events).
+
+Events are a bit special when it comes to handling them in YuiScript, because events have an *event parameter* which contains data about the event that just occurred. Consider how to use the [`text_input`](text_input) element:
+
+```yaml
+- type: text_input
+  text: @editable_text
+  events:
+    on_text_changed: text => @editable_text = text
+```
+
+The `text_input` element has an `on_text_changed` event, and when that event occurs you want to be able to access the new text! To do that, we have to define an [Arrow Function](#Arrow-Functions)
+
 ### Arrow Functions
 
-## Handling Events
-TODO
+Arrow Functions in YuiScript are very similar to [Arrow Functions in JavaScript](https://www.javascripttutorial.net/es6/javascript-arrow-function/). You define an arrow function using the `=>` arrow operator:
+```js
+parameter_name => some_code_here(parameter_name)
+```
+What this does is define a custom function that accepts one parameter, which is named on the left side of the `=>`, and when the function is called you can access the value of that parameter by using its name wherever you want to access the value.
+
+Looking again at the event handler in example above:
+```yaml
+on_text_changed: text => @editable_text = text
+```
+We can now see that this defines an arrow function and names the first parameter `text`, which is then accessed in the code on the right side of the `=>` simply by using `text` again. In this case the code uses `=` to [assign the value](#assigning-values) to a variable on the data context.
+
+**Some important things to remember about arrow functions in YuiScript**:
+* You can currently only define one parameter, unlike arrow functions in java script
+* You don't have to use `@@` escape syntax when handling an event built in to YUI (such as `on_text_changed` in this example). This is because YUI knows that the value of an event *must* be a YuiScript expression - it wouldn't make sense to treat the value as a literal string.
+* You ***do*** have to use `@@` escape syntax with events defined as [slots on custom widgets](Templates). YUI doesn't know whether a given slot is a normal literal value or an event handler, so you have to tell it. See the [Widget Gallery](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Screens/widget_gallery.yui) code as an example.
 
 ## Assigning Values
 TODO
