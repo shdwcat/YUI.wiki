@@ -205,7 +205,7 @@ on_text_changed: text => @editable_text = text
 We can now see that this defines an arrow function and names the first parameter `text`, which is then accessed in the code on the right side of the `=>` simply by using `text` again. In this case the code uses `=` to [assign the value](#assigning-values) to a variable on the data context.
 
 **Some important things to remember about arrow functions in YuiScript**:
-* You can currently only define one parameter, unlike arrow functions in java script
+* You can currently only define **one** parameter, unlike arrow functions in JavaScript.
 * You don't have to use `@@` escape syntax when handling an event built in to YUI (such as `on_text_changed` in this example). This is because YUI knows that the value of an event *must* be a YuiScript expression - it wouldn't make sense to treat the value as a literal string.
 * You ***do*** have to use `@@` escape syntax with events defined as [slots on custom widgets](Templates). YUI doesn't know whether a given slot is a normal literal value or an event handler, so you have to tell it. See the [Widget Gallery](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Screens/widget_gallery.yui) code as an example.
 
