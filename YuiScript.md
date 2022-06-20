@@ -270,18 +270,48 @@ The syntax for using the `|` directive operator is:
 
 `@some_yui_expression | directive1, directive2, etc`
 
+Essentially, a YUI expression goes on the left, and then to the right of `|` you can put a comma separated list of directive names. Directives are evaluated left-to-right in the order that they are written.
+
 The supported directives are:
+#### `final`
+The **`final`** directive causes the expression on the left side to be evaluated *once*, and thereafter it will simply return the value of that expression, rather than evaluating it every time. This can be useful when setting live properties on elements or widgets, so that an expression doesn't need to be evaluated every frame if the value won't change after the first time. Using `final` can improve performance in these situations.
 
-|Directive|Description|
-|---------|-----------|
-|`trace`||
-|`final`||
-|`resolve`||
-|`gm_object`||
-|`eval`||
+#### `resolve`
+The **`resolve`** directive can be useful in [[Templates]]. When declaring the slots for a template in the `slots` section, the default values are treated as [Literal Values](Literal-Values), and will not be evaluated as expressions, due to certain constraints of the system. If you want a slot's default value to be treated as a YuiScript expression, than you need to use `resolve` in the expression where you *access* the slot.
 
-Essentially, a YUI expression goes on the left, and then to the right of `|` you can put a comma separated list of directive names.
+Consider this partial example from the [scrollbox widget definition](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Widgets/scrollbox.yui):
+```yaml
+// in slots section
+  hbar_visible: $scroll_state.info.x_max > 0
+  vbar_visible: $scroll_state.info.y_max > 0
+// in template definition
+- type: viewport
+  canvas:
+    right: $vbar_visible|resolve then $bar_thickness else 0
+    bottom: $hbar_visible|resolve then $bar_thickness else 0
+```
+The `hbar_visible` and `vbar_visible` slots control the visibility of the horizontal and vertical scrollbars. We want the default visibility to be `true` when the scroll_state's x or y maximum value is greater than zero (don't worry about the logic of this if it doesn't make sense).
+
+In order for those default values to be evaluated as *expressions* we need to use the `resolve` directive when accessing those slots, as seen in the second section of the example.
+
+**Warning**: The `resolve` directive *can* be used outside of this situation, but be careful as any string that evaluates to a YuiScript expression will be resolved, so don't use it if the expression being resolved could be manipulated by the player!
+
+#### `gm_object`
+The **`gm_object`** directive can be used to refer to an object instance in GameMaker by its object name. It's a fairly common pattern in GameMaker to have some 'global objects' where only a single (usually persistent) instance of it exists, usually created in the loading room for a game. In some cases you may be able to set that object as the [Data Context](https://github.com/shdwcat/YUI/wiki/Data-Binding#so-whats-the-data-context-exactly) for a [`yui_document`](yui_document), but sometimes you'll want to access a global object from within a particular section of a UI, such as an `obj_music` or `obj_audio_system` object within an Audio Settings screen. For that you can use the `gm_object` directive:
+
+```yaml
+type: text
+data_source: @@ obj_music|gm_object // sets the data context to the first instance of the `obj_music` game object in the current room
+text: @current_track_name // displays the name of the current track
+```
+
+#### `trace`
+The **`trace`** directive sets the `trace` property to `true` on the resulting expression object created in GML. Generally this is only useful for the YUI developer(s) contributing to the project.
+
+### Precedence
 
 The `|` directive operator has the *lowest* precedence of all operators, which means it will evaluate *everything* to the left of the `|` before evaluating the directives themselves. You can target a directive more precisely by placing the full directive expression in parentheses:
 
 `(obj_player|gm_object).health` - accesses the `health` variable on the `obj_player` instance by its object name (equivalent to `obj_player.health` in GML)
+
+[Top](#syntax)
