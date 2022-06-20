@@ -13,6 +13,24 @@ tooltip: @@ 'Tip: ' + @tip_text // escape syntax
 
 Most of the time you will naturally use one of the signifier characters at the start of an expression, but there are a few cases (such as event handlers) where you will need to use the `@@` escape syntax.
 
+# Syntax
+[Keywords](#Keywords)<br/>
+[Identifiers](#Identifiers)<br/>
+[Supported Operators](#Supported-Operators)<br/>
+[Calling Functions](#Calling-Functions)<br/>
+[Handling Events](#Handling-Events)<br/>
+[Assigning Values](#Assigning-Values)
+
+## Keywords
+YUI supports the following keywords:
+|Keyword(s)|Description|
+|----------|-----------|
+|`equals`|equivalent to `==` operator|
+|`not`|equivalent to `!` prefix operator|
+|`and` `or`|use instead of `&&` and <code>&#124;&#124;</code> (which are not supported)|
+|`then` `else`|use instead of `?:` operator (which is not currently supported)|
+|`true` `false` `undefined`|equivalent to the same in GML|
+
 ## Identifiers
 Identifiers are how you refer to values that exist elsewhere: in game data (`@`), slot values (`$`), and resources (`&`).
 
@@ -89,7 +107,18 @@ Resources are a simple and powerful way to declare values or data in one place a
 You can use `.` and `[]` with resource values in the same way as with [`@` data bindings](#-data-binding).
 
 ## Supported Operators
-TODO
+YUI Supports the following operators (from tightest precedence to loosest)
+
+|Prec|Operator|Description|Associates|
+|----|--------|-----------|----------|
+|`()``[]``.`|
+|``|||||
+|``|||||
+|``|||||
+|``|||||
+|``|||||
+|``|||||
+|``|||||
 
 ## Calling Functions
 TODO
