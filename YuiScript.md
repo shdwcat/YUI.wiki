@@ -274,10 +274,11 @@ The supported directives are:
 
 |Directive|Description|
 |---------|-----------|
-|`trace`|
-|`trace`|
-|`trace`|
-|`trace`|
+|`trace`||
+|`final`||
+|`resolve`||
+|`gm_object`||
+|`eval`||
 
 Essentially, a YUI expression goes on the left, and then to the right of `|` you can put a comma separated list of directive names.
 
