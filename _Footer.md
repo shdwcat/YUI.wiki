@@ -1,1 +1,1 @@
-[[Home]] - [[Elements]] - [[Built-in Widgets]] - [[Themes]] - [[YuiScript]]
+[[Home]] - [[Elements]] - [[Built-in Widgets]] - [[YuiScript]] - [[Themes]]
