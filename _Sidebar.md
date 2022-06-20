@@ -2,7 +2,7 @@
 [[Home]]<br/>
 [[Features]]
 
-#### Concepts
+### Concepts
 
 - [[YUI Files]]
   - [[Screens]]
@@ -10,6 +10,7 @@
   - [[Themes]]
 - [[Live Reload]]
 - [[Data Binding]]
+  - [[YuiScript]]
 - [[Selection Scopes]]
 - [[Events]]
 - [[Interactions]]
@@ -19,7 +20,7 @@
   - [[Templates]]
   - [[Fragments]]
 
-#### Game Objects
+### Game Objects
 - [`yui_document`](yui_document)
 - [`YuiGlobals`](YuiGlobals)
 - [`YuiCursorManager`](YuiCursorManager)
@@ -27,9 +28,14 @@
   - [`yui_game_item`](yui_game_item)
 * [`o_yui_screen`](o_yui_screen)
 
-#### [[Elements]]
+### [[Elements]]
 - [[Shared Properties]]
 * [[panel]]
+  * [[vertical]]
+  * [[horizontal]]
+  * [[grid]]
+  * [[canvas]]
+  * [[radial]]
 * [[text]]
 * [[text_input]]
 * [[image]]
@@ -41,9 +47,13 @@
 * [[data_template]]
 - [[What about ___?]]
 
-#### [[Layouts]]
-- [[vertical]]
-- [[horizontal]]
-- [[grid]]
-- [[canvas]]
-- [[radial]]
+### [[Built-in Widgets]]
+* [[checkbox]]
+* [[dropdown_menu]]
+* [[menu]]
+* [[meter_bar]]
+* [[scrollbox]]
+* [[slider]]
+* [[slide_toggle]]
+* [[switcher]]
+* [[child_window]]
