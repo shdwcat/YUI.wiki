@@ -11,7 +11,6 @@
 - [[Live Reload]]
 - [[Data Binding]]
   - [[YuiScript]]
-- [[Selection Scopes]]
 - [[Events]]
 - [[Interactions]]
   - [[Drag and Drop]]
