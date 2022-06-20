@@ -36,7 +36,7 @@ The Data Context acts as the basis for all data bindings in a screen. The data c
 
 As described in the `panel` example above, the data context for a `panel`'s template will automatically change to match the each item. You can also manually change the data context for an element via the `data_source` [shared property](Shared-Properties). This can be useful if your data context has variables which are themselves important structs.
 
-### Advanced Data Binding
+### Advanced Data Binding: YuiScript
 
 So far the examples have only shown that you can bind to a single variable on the data context, but in fact there is a whole [[YuiScript]] scripting language that you can use when setting values on an element.
 
