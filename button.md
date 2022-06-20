@@ -1,3 +1,5 @@
+# [!] Needs Update for 0.3.0 [!]
+
 A `button` element creates a clickable button in the UI, with a background image (or color+border) and some content which could be a simple string like "OK", or any YUI element you want to put inside the button. Maybe don't put buttons inside your buttons though, right?
 
 ## Adding a `popup`
