@@ -6,7 +6,7 @@ Writing UI code is annoying and tedious! Why write UI code when you can edit rea
 
 Notable features:
 - [[Live Reload]] while the game is running!
-- Flexible and powerful [[Data Binding]] and [scripting](YuiScript) system to get your game data into the UI
+- Flexible and powerful [[Data Binding]] and [Embedded Scripting](YuiScript) system to get your game data into the UI
 - [Template](Templates) system lets you design and re-use [[custom widgets]]
 - [Theme](Themes) system and widget styles
 - Powerful [[Drag and Drop]] feature built in (no coding necessary!)
