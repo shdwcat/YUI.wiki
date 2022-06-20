@@ -137,7 +137,24 @@ However, sometimes *neither* side is a string, but you want to concatenate the r
 The second example illustrates a more common case where you might use this, because you might not even *know* whether either `@left` or `@right` will be a string.
 
 ## Calling Functions
-TODO
+Calling functions in YuiScript is fairly simple, but first we should be clear about what kind of functions we can call:
+* Runtime Functions - the functions built into GML, such as [`string_format`](https://manual.yoyogames.com/index.htm#t=GameMaker_Language%2FGML_Reference%2FStrings%2Fstring_format.htm)
+* Script Functions - the functions you add via Script Assets, such as `yui_log` (added by YUI, among others)
+* Methods - these are functions defined on objects and structs within the game, such as in a struct declaration or constructor function
+* [Arrow Functions](#Arrow-Functions) - these are functions you define (and call) directly within YUI (see below)
+
+The first two kinds of functions are the simplest to use, as you do it the same way you would in GML:
+```yaml
+type: button
+content: @@ string_format(@health, 0, 0)
+on_click: @@ yui_log('Clicked!')
+```
+So far this is pretty simple, it looks just like normal GML! But note that we have to use `@@` escape syntax since `string_format` doesn't start with a [signifier character](#using-yuiscript-in-a-yui-file). This is a little ugly, so YUI also provides the infix call operator `>>`:
+```yaml
+type: button
+content: @health >> string_format(0, 0)
+```
+What `>>` means is to take the value on the left and *insert* it as the first parameter to the method call on the right. `string_format(@health, 0, 0)` and `@health >> string_format(0, 0)` function exactly the same. But conveniently, now the first character of the expression is a signifier character, so we no longer have to use `@@` escape syntax to call the function on our `@health` value.
 
 ## Handling Events
 TODO
