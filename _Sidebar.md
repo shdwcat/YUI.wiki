@@ -10,8 +10,14 @@
   - [[Themes]]
 - [[Live Reload]]
 - [[Data Binding]]
-  - [[YuiScript]]
   - [Events and Data Flow](Events)
+- [[YuiScript]]
+  - [Keywords](https://github.com/shdwcat/YUI/wiki/YuiScript#Keywords)<br/>
+  - [Identifiers](https://github.com/shdwcat/YUI/wiki/YuiScript#Identifiers)<br/>
+  - [Supported Operators](https://github.com/shdwcat/YUI/wiki/YuiScript#Supported-Operators)<br/>
+  - [Calling Functions](https://github.com/shdwcat/YUI/wiki/YuiScript#Calling-Functions)<br/>
+  - [Handling Events](https://github.com/shdwcat/YUI/wiki/YuiScript#Handling-Events)<br/>
+  - [Assigning Values](https://github.com/shdwcat/YUI/wiki/YuiScript#Assigning-Values)
 - [[Custom Widgets]]
   - [[Templates]]
   - [[Fragments]]
