@@ -221,9 +221,9 @@ We can now see that this defines an arrow function and names the first parameter
 * You ***do*** have to use `@@` escape syntax with events defined as [slots on custom widgets](Templates). YUI doesn't know whether a given slot is a normal literal value or an event handler, so you have to tell it. See the [Widget Gallery](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Screens/widget_gallery.yui) code as an example.
 
 ## Assigning Values
-Assigning values in YuiScript works about the same as it does in GML, but there are limitations on what kinds of values are **assignable**:
+Assigning values in YuiScript works about the same as it does in GML, but there are limitations on what kinds of values are **assignable**.
 
-#### Assignable
+#### Assignable:
 * `@health = 100` - assigning a value to a variable on the data context
 * `@inventory.potion_count = 2` - assigning a value to a nested variable on the data context
 * `@equipped_items[0] = @weapon` - assigning a value to an index in an array
