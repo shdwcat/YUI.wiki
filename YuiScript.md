@@ -15,6 +15,7 @@ Most of the time you will naturally use one of the signifier characters at the s
 
 # Syntax
 [Keywords](#Keywords)<br/>
+[Literal Values](#Literal-Values)
 [Identifiers](#Identifiers)<br/>
 [Supported Operators](#Supported-Operators)<br/>
 [Calling Functions](#Calling-Functions)<br/>
@@ -30,6 +31,9 @@ YUI supports the following keywords:
 |`and` `or`|use instead of `&&` and <code>&#124;&#124;</code> (which are not supported)|
 |`then` `else`|use instead of `?:` operator (which is not currently supported)|
 |`true` `false` `undefined`|equivalent to the same in GML|
+
+## Literal Values
+TODO
 
 ## Identifiers
 Identifiers are how you refer to values that exist elsewhere: in game data (`@`), slot values (`$`), and resources (`&`).
@@ -190,6 +194,13 @@ Events are a bit special when it comes to handling them in YuiScript, because ev
 
 The `text_input` element has an `on_text_changed` event, and when that event occurs you want to be able to access the new text! To do that, we have to define an [Arrow Function](#Arrow-Functions).
 
+One last thing to know about event handlers is that you can set multiple handler expressions for a single event by using YAML array syntax:
+```yaml
+on_text_changed:
+  - text => @editable_text = text
+  - text => yui_log('text updated to: ' + text)
+```   
+
 ### Arrow Functions
 
 Arrow Functions in YuiScript are very similar to [Arrow Functions in JavaScript](https://www.javascripttutorial.net/es6/javascript-arrow-function/). You define an arrow function using the `=>` arrow operator:
@@ -210,7 +221,22 @@ We can now see that this defines an arrow function and names the first parameter
 * You ***do*** have to use `@@` escape syntax with events defined as [slots on custom widgets](Templates). YUI doesn't know whether a given slot is a normal literal value or an event handler, so you have to tell it. See the [Widget Gallery](https://github.com/shdwcat/YUI/blob/main/datafiles/YUI/Screens/widget_gallery.yui) code as an example.
 
 ## Assigning Values
-TODO
+Assigning values in YuiScript works about the same as it does in GML, but there are limitations on what kinds of values are **assignable**:
+
+#### Assignable
+* `@health = 100` - assigning a value to a variable on the data context
+* `@inventory.potion_count = 2` - assigning a value to a nested variable on the data context
+* `@equipped_items[0] = @weapon` - assigning a value to an index in an array
+* `$scroll_state.y = 0` - assigning a value to a nested variable on a slot (**note**: you cannot set a slot directly!)
+
+#### Not Assignable:
+* `@ = 'this is invalid'` - you cannot set the data context itself to a new value
+* `$weapon = 'this is invalid'` - you cannot set a slot variable directly (only nested variables on slots, see above)
+* `text => text = "this is invalid"` - you cannot assign to an arrow function parameter
+
+If you try to perform an invalid assignment, YUI will give you an error (usually when loading the [screen file](Screens)).
+
+An important thing to keep in mind about YuiScript is that there are **no local variables**. You cannot do `var name = 'Alice'`, for example.
 
 ## Directives (Advanced)
 TODO
