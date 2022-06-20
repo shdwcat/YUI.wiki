@@ -1,3 +1,5 @@
+# [!] Needs Update for 0.3.0 [!]
+
 A `popup` is used to render some elements _above_ the main screen (or even over another popup!). Currently, the only place you'll need to declare a `popup` is with the [`button`](button) 's [`popup`](https://github.com/shdwcat/YUI/wiki/button#core-properties) property. (Putting a popup in a [`panel`](panel)'s children won't work properly.)
 
 # Required Properties
