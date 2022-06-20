@@ -1,8 +1,8 @@
 ## Table of Contents
 [[Home]]<br/>
-[[Features]]
+[[Features]]<br/>
 
-### Concepts
+### Concepts<br/>
 
 - [[YUI Files]]
   - [VS Code Syntax Highlighting](https://github.com/shdwcat/YUI/wiki/YUI-Files#syntax-highlighting-in-vs-code)
