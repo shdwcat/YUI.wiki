@@ -142,7 +142,7 @@ YUI Supports the following operators (from tightest precedence to loosest):
 |Prec|Operator|Description|Associates|
 |----|--------|-----------|----------|
 |1|`()` `[]` `.` [`>>`](#Calling-Functions)|Grouping, Subscript, [Method Call](#Calling-Functions)|Left|
-|2|`!`|Not|Right|
+|2|`!` `not`|Not|Right|
 |3|`*` `/`|Multiple, Divide|Left|
 |4|`+` `-`|Add, Subtract|Left|
 |5|`$+`|[String Concatenation](#String-Concatenation)|Left|
