@@ -68,7 +68,7 @@ These macros configure the verbs YUI will use to check for directional navigatio
 #macro YUI_INPUT_VERB_PAD_SCROLL_RIGHT "aim_right"
 ```
 
-These macros configure the verbs YUI will use to check for scrolling the currently focused item. By default, `__input_config_verbs` binds these to the gamepad's right stick by default, which is one of the common ways gamepad scrolling support is set up in games.
+These macros configure the verbs YUI will use to check for scrolling the currently focused item. By default, `__input_config_verbs` binds these to the gamepad's right stick, which is one of the common ways gamepad scrolling support is set up in games.
 
 NOTE: Left/Right scrolling is not currently connected but will be added in the future.
 
