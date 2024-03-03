@@ -25,6 +25,8 @@
 - [[Interactions]]
   - [[Drag and Drop]]
   - [[Element Drag]]
+- Library Support
+  - [[Input]]
 
 ### [[Elements]]
 - [[Shared Properties]]
